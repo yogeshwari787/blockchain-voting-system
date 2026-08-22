@@ -1,0 +1,13 @@
+{
+  "name": "voting-minimal",
+  "version": "1.0.0",
+  "description": "Minimal Hardhat + Solidity blockchain voting prototype",
+  "scripts": {
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.3",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0"
+  }
+}
